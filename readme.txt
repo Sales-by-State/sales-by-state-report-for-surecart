@@ -5,7 +5,7 @@ Tags: sales-report, sales-by-state, surecart, analytics, sales-tax
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,9 @@ Use the [WordPress.org support forum](https://wordpress.org/support/plugin/sales
 
 == Changelog ==
 
+= 1.0.4 =
+* Fixed: sorting the report by an amount from highest to lowest showed the lowest first, and the other way round.
+
 = 1.0.3 =
 * Fix: no more PHP deprecation notice on the report screen when the store is not connected to SureCart yet.
 * Tweak: tested up to WordPress 7.2.
@@ -123,6 +126,9 @@ Use the [WordPress.org support forum](https://wordpress.org/support/plugin/sales
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.4 =
+Fixes the sort direction of the amount columns.
 
 = 1.0.3 =
 Fixes a PHP deprecation notice on stores not yet connected to SureCart.

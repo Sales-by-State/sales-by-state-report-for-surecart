@@ -488,7 +488,7 @@
 				return String( a.state_name ).localeCompare( String( b.state_name ) );
 			}
 
-			return left < right ? direction : -direction;
+			return left < right ? -direction : direction;
 		} );
 
 		return copy;
